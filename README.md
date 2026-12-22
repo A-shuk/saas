@@ -90,7 +90,7 @@ npm run build
 npm run start
 ```
 This produces the production build and runs the Next.js server locally. In production, the project is deployed to Vercel; the current production URL is:
-https://saas-isrvfzgqz-arushs-projects-8c78b9d9.vercel.app
+https://saas-sooty-pi.vercel.app/
 
 If you want to deploy on Vercel, connect the GitHub repository to your Vercel account and configure environment variables in the Vercel dashboard (see `/wiki/intergration.md` for required keys).
 
