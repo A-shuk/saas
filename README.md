@@ -1,6 +1,6 @@
 # saas
 
-Visit the Production Website: https://saas-isrvfzgqz-arushs-projects-8c78b9d9.vercel.app
+Visit the Production Website: https://saas-sooty-pi.vercel.app/
 
 saas is a Next.js / React application that uses Supabase as its database and Clerk for authentication. Server-side/back-end logic is implemented as Next.js server actions located in the `/actions` directory and the application is deployed on Vercel.
 
